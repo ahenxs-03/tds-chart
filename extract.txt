@@ -1,0 +1,10 @@
+Reproducible agent instructions
+
+1. Open the assigned "Daily revenue" chart from GA6 while the question is open.
+2. Record the Assignment ID shown above the chart.
+3. For each date button D01 through D12: select it, confirm the label reads "Dxx - USD", and capture a screenshot of the value displayed beside it.
+4. Give the screenshots to a vision-capable AI agent. Transcribe the displayed integer for each date. Do not estimate from point positions or axis gridlines.
+5. Check that all 12 dates appear exactly once and that the Assignment ID matches on every screenshot.
+6. Write {"assignment": "<ID>", "values": {"D01": <int>, ..., "D12": <int>}} to report.json.
+
+For this run, steps 1-3 were done manually by the student and steps 4-6 by Claude.
